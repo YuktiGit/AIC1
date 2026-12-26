@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "c1-connector-builder",
+  "version": "0.1.0",
+  "description": "Connects Hermes to the C1 (ConductorOne) MCP server and ships a guided workflow for authoring, testing and handing off custom connectors.",
+  "license": "MIT",
+  "keywords": ["conductorone", "c1", "connector", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "c1": {
+          "trust": "untrusted",
+          "timeout": 900
+        }
+      }
+    }
+  }
+}
